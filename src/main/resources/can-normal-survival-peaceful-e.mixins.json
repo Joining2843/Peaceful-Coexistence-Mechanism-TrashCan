@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.dreamlidrays233.cnspe.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"MobEntityPeacefulMixin",
+		"NaturalSpawnerPeacefulMixin",
+		"HostileEntityAggroMixin",
+		"CreeperEntityFireworkMixin",
+		"PlayerEntityHungerMixin",
+		"PlayerEntityPeacefulHungerMixin",
+		"PoisonStatusEffectMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

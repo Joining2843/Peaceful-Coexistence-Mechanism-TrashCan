@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "can-normal-survival-peaceful-e",
+	"version": "0.1.1-beta",
+	"name": "Can Normal Survival Peaceful-E",
+	"description": "Now you’re in Peaceful Mode, where you can experience a difficulty even easier than Easy Mode. Monsters will become neutral, hunger decreases, but more slowly. If you get poisoned, your health drops to 12, and if your hunger reaches 0, your health also drops to 8.",
+	"authors": [
+		"LK-Team",
+		"Joining2843",
+		"DreamLidrays233"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/can-normal-survival-peaceful-e/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.dreamlidrays233.cnspe.CanNormalSurvivalPeacefulE"
+		],
+		"client": [
+			"com.dreamlidrays233.cnspe.client.CanNormalSurvivalPeacefulEClient"
+		]
+	},
+	"mixins": [
+		"can-normal-survival-peaceful-e.mixins.json",
+		{
+			"config": "can-normal-survival-peaceful-e.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~26.3",
+		"java": ">=24",
+		"fabric-api": "*"
+	}
+}
